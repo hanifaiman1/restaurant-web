@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasty Bites Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header>
+    <div class="box">
+    <h1>Tasty Bites Restaurant</h1>
+    <p>Delicious Meals, Great Experience</p>
+    </div>
+
+    
+
+    <div class="gallery">
+        <div class="food-item">
+            <img src="images/pizza.png" alt="Pizza">
+            <p>Pizza</p>
+
+        </div>
+        <div class="food-item">
+            <img src="images/burger.png" alt="Burger">
+            <p>Burger</p>
+        </div>
+        <div class="food-item">
+             <img src="images/rice.png" alt="Rice">
+             <p>Rice</p>
+        </div>
+        
+        
+    </div>
+</header>
+
+<nav>
+    <a href="#">Home</a> |
+    <a href="#">Menu</a> |
+    <a href="#">About</a> |
+    <a href="#">Contact</a>
+</nav>
+
+<hr>
+
+<section>
+    <h2>About Us</h2>
+    <p>We serve fresh and tasty local and continental dishes at affordable prices.</p>
+</section>
+
+<section>
+    <h2>Our Menu</h2>
+
+    <ul>
+        <li>Pizza</li>
+        <li>Burger</li>
+        <li>Rice</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Opening Hours</h2>
+
+    <table border="1">
+        <tr>
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>Monday - Friday</td>
+            <td>8:00 AM - 9:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>Saturday - Sunday</td>
+            <td>9:00 AM - 10:00 PM</td>
+        </tr>
+
+    </table>
+</section>
+
+<section>
+
+
+
+<form onsubmit="alert('Reservation Successful! Thank you for booking with Tasty Bites Restaurant.'); return false;">
+
+<label>Full Name:</label><br>
+<input type="text" required><br><br>
+
+<label>Email:</label><br>
+<input type="email" required><br><br>
+
+<label>Password:</label><br>
+<input type="password" required><br><br>
+
+<label>Phone Number:</label><br>
+<input type="tel" required><br><br>
+
+<label>Reservation Date:</label><br>
+<input type="date" required><br><br>
+
+<p>Meal Type:</p>
+
+<label>
+<input type="radio" name="meal" value="Breakfast"> Breakfast
+</label><br><br>
+<label>
+<input type="radio" name="meal" value="Lunch"> Lunch
+</label><br><br>
+<label>
+<input type="radio" name="meal" value="Dinner"> Dinner
+</label>
+
+
+<p>Extras:</p>
+<label>
+<input type="checkbox" name="extras" value="Drinks"> Drinks
+</label><br><br>
+ 
+<label>
+<input type="checkbox" name="extras" value="Dessert"> Dessert
+</label>
+
+
+<label>Number of Guests:</label><br>
+
+<select required>
+<option>Select</option>
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+</select>
+
+<br><br>
+
+<label>Special Request:</label><br>
+
+<textarea rows="4" cols="30"></textarea>
+
+<br><br>
+
+<input type="submit" value="Book Table">
+<input type="reset" value="Reset">
+
+</form>
+
+</section>
+
+<hr>
+
+<footer>
+<p>&copy; 2026 Tasty Bites Restaurant</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+body{
+    background-color: #f8f8f8;
+}
+h1{
+    color:darkred;
+    text-align: center;
+    font-size: 40px;
+}
+
+p{
+    color: #444;
+    font-size: 18px;
+    text-align: center;
+}
+
+nav{
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+nav a:hover{
+    color: gold;
+}
+
+form{
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border:1px solid grey;
+    border-radius: 5px;
+}
+
+button{
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: red;
+}
+
+.box{
+    border:2px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+.menu{
+    display:flex;
+    justify-content: space-around;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.gallery img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+/*Responsive Design*/
+@media (max-width:768px){
+
+    nav{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu{
+        flex-direction: column;
+    }
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+    form{
+        width:90%;
+    }
+    h1{
+        font-size: 30px;
+    }
+}
